@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redmi Mobiles Showcase</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:#b3b3ff;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 40px 20px;
+}
+
+/* CONTAINER */
+.mobiles {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px 25px;
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* CARD */
+.mobile-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.mobile-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+.mobile-card img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* INFO */
+.mobile-info {
+    flex: 1;
+}
+
+.mobile-info h2 {
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.mobile-info p {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+/* LIST */
+.mobile-info ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #000;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #333;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .mobile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mobile-card img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color:#000000;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Redmi Mobiles</h1>
+<p>Explore our top Redmi smartphones</p>
+</header>
+
+<section class="mobiles">
+
+<!-- PHONE 1 -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-12-pro-1.jpg">
+<div class="mobile-info">
+<h2>Redmi Note 12 Pro</h2>
+<p>Powerful smartphone with AMOLED display and excellent camera.</p>
+
+<p><b>Available in:</b> Pune, Mumbai, Delhi</p>
+
+<ul>
+<li><b>Processor:</b> Dimensity 1080</li>
+<li><b>Display:</b> 6.67" AMOLED</li>
+<li><b>Camera:</b> 50MP Sony IMX766</li>
+<li><b>Battery:</b> 5000mAh</li>
+<li><b>Charging:</b> 67W Fast Charging</li>
+</ul>
+
+<a href="redmi1.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- PHONE 2 -->
+<div class="mobile-card">
+<img src="redmi1.png">
+<div class="mobile-info">
+<h2>Redmi Note 11</h2>
+<p>Popular mid-range phone with solid battery life.</p>
+
+<p><b>Available in:</b> Pune, Mumbai, Delhi</p>
+
+<ul>
+<li><b>Processor:</b> Snapdragon 680</li>
+<li><b>Display:</b> 6.43" AMOLED</li>
+<li><b>Camera:</b> 50MP Quad Camera</li>
+<li><b>Battery:</b> 5000mAh</li>
+<li><b>Charging:</b> 33W Fast Charge</li>
+</ul>
+
+<a href="redmi2.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- PHONE 3 -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-12-1.jpg">
+<div class="mobile-info">
+<h2>Redmi 12</h2>
+<p>Affordable smartphone with modern design and smooth usage.</p>
+
+<p><b>Available in:</b> Pune, Mumbai, Delhi</p>
+
+<ul>
+<li><b>Processor:</b> Helio G88</li>
+<li><b>Display:</b> 6.79" LCD</li>
+<li><b>Camera:</b> 50MP</li>
+<li><b>Battery:</b> 5000mAh</li>
+<li><b>Charging:</b> 18W</li>
+</ul>
+
+<a href="redmi3.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- PHONE 4 -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-10-2022-1.jpg">
+<div class="mobile-info">
+<h2>Redmi 10</h2>
+<p>Budget-friendly phone with reliable performance.</p>
+
+<p><b>Available in:</b> Pune, Mumbai, Delhi</p>
+
+<ul>
+<li><b>Processor:</b> Helio G88</li>
+<li><b>Display:</b> 6.5" LCD</li>
+<li><b>Camera:</b> 50MP</li>
+<li><b>Battery:</b> 5000mAh</li>
+<li><b>Charging:</b> 18W</li>
+</ul>
+
+<a href="redmi4.html" class="btn">View Details</a>
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>&copy; 2026 Redmi Mobile Showcase</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivo X90 Pro Shopping Page</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    gap: 40px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.image-section img {
+    width: 300px;
+    height: auto;
+}
+
+.info-section {
+    flex: 1;
+}
+
+.info-section h1 {
+    color: #333;
+    margin-top: 0;
+}
+
+.about {
+    margin-top: 20px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #0071e3;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #005bb5;
+}
+
+/* Vertical Table Style */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #f8f8f8;
+    width: 35%;
+    font-weight: bold;
+}
+
+tr:nth-child(even) td {
+    background-color: #f9f9f9;
+}
+
+tr:hover td {
+    background-color: #e6f2ff;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-section img {
+        width: 100%;
+    }
+}
+/* BUTTONS */
+.button-group{
+    margin-top:20px;
+}
+
+button{
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    font-size:15px;
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+.cart-btn{
+    background:#3399ff;
+    color:white;
+}
+
+.buy-btn{
+    background:#ffa41c;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Image Section -->
+    <div class="image-section">
+        <img src="https://fdn2.gsmarena.com/vv/pics/vivo/vivo-x90-pro-1.jpg" alt="Vivo X90 Pro">
+    </div>
+
+    <!-- Info Section -->
+    <div class="info-section">
+        <h1>Vivo X90 Pro</h1>
+
+        <!-- About Section -->
+        <div class="about">
+            <h3>About this item</h3>
+            <p>
+                Vivo X90 Pro features a stunning 6.78-inch AMOLED display and powerful camera system.<br>
+                Smooth performance with 12 GB RAM and fast processor.<br>
+                Rear quad-camera setup with 50MP main camera for professional-quality photos.<br>
+                Multiple storage options and long-lasting battery life.<br>
+                Sleek, water and dust resistant design.
+            </p>
+        </div>
+
+        <!-- Product Information Table -->
+        <h3>Product Information</h3>
+        <table>
+            <tr>
+                <th>Display</th>
+                <td>6.7-inch Super Retina XDR display</td>
+            </tr>
+            <tr>
+                <th>Capacity</th>
+                <td>128GB, 256GB, 512GB, 1TB</td>
+            </tr>
+            <tr>
+                <th>Splash, Water, and Dust Resistant</th>
+                <td>Ceramic Shield front, glass back and aluminum design, water and dust resistant (IP68)</td>
+            </tr>
+            <tr>
+                <th>Camera and Video</th>
+                <td>Dual-camera system: 12MP Main, 12MP Ultrawide with Portrait mode, Depth Control, Portrait Lighting, Smart HDR 4, and 4K Dolby Vision HDR video up to 60 fps</td>
+            </tr>
+            <tr>
+                <th>Front Camera</th>
+                <td>12MP TrueDepth front camera with Portrait mode, Depth Control, Portrait Lighting, Smart HDR 4</td>
+            </tr>
+            <tr>
+                <th>Power and Battery</th>
+                <td>Video playback up to 26 hours, streamed up to 20 hours, audio up to 100 hours. 20W adapter or higher for fast charging (up to 50% in 30 minutes)</td>
+            </tr>
+            <tr>
+                <th>In the Box</th>
+                <td>iPhone with iOS 16, USB-C to Lightning Cable, Documentation</td>
+            </tr>
+            <tr>
+                <th>Warranty</th>
+                <td>Apple One-Year Limited Warranty</td>
+            </tr>
+            <tr>
+                <th>Height</th>
+                <td>6.33 inches (160.8 mm)</td>
+            </tr>
+            <tr>
+                <th>Width</th>
+                <td>3.07 inches (78.1 mm)</td>
+            </tr>
+            <tr>
+                <th>Depth</th>
+                <td>0.31 inch (7.80 mm)</td>
+            </tr>
+            <tr>
+                <th>Weight</th>
+                <td>7.16 ounces (203 grams)</td>
+            </tr>
+        </table>
+
+        <div class="button-group">
+<button class="cart-btn">$45,000</button><br><br>
+<button class="buy-btn">Buy Now</button>
+</div>
+
+
+    </div>
+
+</div>
+
+</body>
+</html>

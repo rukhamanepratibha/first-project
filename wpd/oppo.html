@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPPO Mobiles Showcase</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffb3ff;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 30px 20px;
+}
+
+/* CONTAINER */
+.mobiles {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CARD */
+.mobile-card {
+    display: flex;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.mobile-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+.mobile-card img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* INFO */
+.mobile-info {
+    padding: 20px;
+}
+
+.mobile-info h2 {
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.mobile-info p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* LIST */
+.mobile-info ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #000000;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3949ab;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .mobile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mobile-card img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>OPPO Mobiles</h1>
+<p>Explore our top OPPO smartphones</p>
+</header>
+
+<section class="mobiles">
+
+<!-- OPPO Find X5 Pro -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/oppo/oppo-find-x5-pro-1.jpg">
+<div class="mobile-info">
+<h2>OPPO Find X5 Pro</h2>
+<p>Flagship OPPO phone with premium design and powerful camera.</p>
+
+<ul>
+<li><b>Processor:</b> Snapdragon 8 Gen 1</li>
+<li><b>Display:</b> 6.7" AMOLED</li>
+<li><b>Camera:</b> 50MP Hasselblad</li>
+<li><b>Battery:</b> 5000mAh</li>
+<li><b>Charging:</b> 80W Fast Charging</li>
+</ul>
+
+<a href="oppo1.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- OPPO Reno 8 Pro -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/oppo/oppo-reno8-pro-1.jpg">
+<div class="mobile-info">
+<h2>OPPO Reno 8 Pro</h2>
+<p>Stylish phone with great camera and fast charging.</p>
+
+<ul>
+<li><b>Processor:</b> Dimensity 8100</li>
+<li><b>Display:</b> 6.7" AMOLED</li>
+<li><b>Camera:</b> 50MP Sony IMX766</li>
+<li><b>Battery:</b> 4500mAh</li>
+<li><b>Charging:</b> 80W SUPERVOOC</li>
+</ul>
+
+<a href="oppo2.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- OPPO F21 Pro -->
+<div class="mobile-card">
+<img src="oppo.png">
+<div class="mobile-info">
+<h2>OPPO F21 Pro</h2>
+<p>Mid-range phone with stylish design and solid performance.</p>
+
+<ul>
+<li><b>Processor:</b> Snapdragon 680</li>
+<li><b>Display:</b> 6.43" AMOLED</li>
+<li><b>Camera:</b> 64MP AI Camera</li>
+<li><b>Battery:</b> 4500mAh</li>
+<li><b>Charging:</b> 33W Fast Charge</li>
+</ul>
+
+<a href="oppo3.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- OPPO Reno 9 -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/oppo/oppo-reno9-1.jpg">
+<div class="mobile-info">
+<h2>OPPO Reno 9</h2>
+<p>Latest OPPO phone with sleek design and smooth performance.</p>
+
+<ul>
+<li><b>Processor:</b> Snapdragon 778G</li>
+<li><b>Display:</b> 6.7" AMOLED</li>
+<li><b>Camera:</b> 64MP Dual Camera</li>
+<li><b>Battery:</b> 4500mAh</li>
+<li><b>Charging:</b> 67W Fast Charging</li>
+</ul>
+
+<a href="oppo4.html" class="btn">View Details</a>
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>&copy; 2026 OPPO Mobile Showcase</p>
+</footer>
+
+</body>
+</html>

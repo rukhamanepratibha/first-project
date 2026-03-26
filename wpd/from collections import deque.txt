@@ -1,0 +1,159 @@
+from collections import deque
+graph={
+        'A':['B','C'],
+        'B':['D','E'],
+        'C':['F'],
+        'D':[],
+        'E':[],
+        'F':[]
+    }
+visited=[]
+queue=deque()
+def bfs(visited,graph,node):
+    visited.append(node)
+    queue.append(node)
+    while queue:
+        s=queue.popleft()
+        print(s,end=" ")
+        for neighbor in graph[s]:
+            if neighbor not in visited:
+                visited.append(neighbor)
+                queue.append(neighbor)
+bfs(visited,graph,'A')
+
+#output
+A B C D E F 
+=== Code Execution Successful ===
+
+
+#DEPTH FIRST SEARCH
+
+
+graph={
+    'A':['B','C'],
+    'B':['D','E'],
+    'C':['F'],
+    'D':[],
+    'F':[],
+    'E':[]
+}
+visited=set()
+def dfs(visited,graph,node):
+    if node not in visited:
+        print(node,end=" ")
+        visited.add(node)
+        for neighbor in graph[node]:
+            dfs(visited,graph,neighbor)
+dfs(visited,graph,'A')            
+            
+#output
+
+A B D E C F 
+=== Code Execution Successful ===
+
+
+
+
+
+
+import random
+
+def objective_function(x):
+    return -x**2 + 4*x
+
+def hill_climbing(start, step_size, max_iterations):
+    current = start
+    
+    for i in range(max_iterations):
+        neighbor1 = current + step_size
+        neighbor2 = current - step_size
+
+        current_value = objective_function(current)
+        value1 = objective_function(neighbor1)
+        value2 = objective_function(neighbor2)
+
+        if value1 > current_value:
+            current = neighbor1
+        elif value2 > current_value:
+            current = neighbor2
+        else:
+            break
+
+    return current, objective_function(current)
+
+
+# These lines must be OUTSIDE the function
+start = random.uniform(-10, 10)
+step_size = 0.1
+max_iterations = 100
+
+solution, value = hill_climbing(start, step_size, max_iterations)
+
+print("Best solution (x):", solution)
+print("Maximum value f(x):", value)
+
+
+#output
+
+Best solution (x): 1.9746229139190647
+Maximum value f(x): 3.999356003502041
+
+=== Code Execution Successful ===
+
+
+
+
+
+#BFS breath first search programm
+
+from queue import PriorityQueue
+
+# Graph with cost (heuristic values)
+graph = {
+    'A': [('B', 4), ('C', 3)],
+    'B': [('D', 5), ('E', 2)],
+    'C': [('F', 6)],
+    'D': [],
+    'E': [],
+    'F': []
+}
+
+def best_first_search(start, goal):
+    visited = []
+    pq = PriorityQueue()
+
+    pq.put((0, start))   # (cost, node)
+
+    while not pq.empty():
+        cost, node = pq.get()
+
+        if node not in visited:
+            print("Visited Node:", node)
+            visited.append(node)
+
+            if node == goal:
+                print("Goal Reached!")
+                return
+
+            for neighbor, weight in graph[node]:
+                if neighbor not in visited:
+                    pq.put((weight, neighbor))
+
+# Run the algorithm
+start = 'A'
+goal = 'F'
+
+best_first_search(start, goal)
+
+#output
+
+Visited Node: A
+Visited Node: C
+Visited Node: B
+Visited Node: E
+Visited Node: D
+Visited Node: F
+Goal Reached!
+
+=== Code Execution Successful ===
+

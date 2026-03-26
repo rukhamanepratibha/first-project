@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samsung Galaxy S20 Shopping Page</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    gap: 40px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.image-section img {
+    width: 500px;
+    height:500px;
+}
+
+.info-section {
+    flex: 1;
+}
+
+.info-section h1 {
+    color: #333;
+    margin-top: 0;
+}
+
+.about {
+    margin-top: 20px;
+}
+
+
+/* Vertical Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #f2f2f2;
+    width: 35%;
+}
+
+/* BUTTONS */
+.button-group{
+    margin-top:20px;
+}
+
+button{
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    font-size:15px;
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+.cart-btn{
+    background:#3399ff;
+}
+
+.buy-btn{
+    background:#ffa41c;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-section img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Image -->
+    <div class="image-section">
+        <img src="samsung3.jpg" alt="Samsung Galaxy S20">
+    </div>
+
+    <!-- Right Info Section -->
+    <div class="info-section">
+        <h1>Samsung Galaxy S20</h1>
+ <ul>
+            <li><b>Brand:</b> Galaxy S20</li>
+            <li><b>Operating System:</b> Android</li>
+            <li><b>RAM:</b> 6.1 GB</li>
+            <li><b>CPU Model:</b> Others</li>
+            <li><b>CPU Speed:</b> 8.1 GHz</li>
+        </ul>
+
+        <ul>
+            <li>7.1-inch Super Retina XDR OLED display</li>
+            <li>Samsung Galaxy S23 Processor</li>
+            <li>Dual 17MP rear camera and 12MP front camera</li>
+            <li>Available with 128GB, 256GB, and 632GB storage options</li>
+        </ul>
+
+        <!-- About Section -->
+        <div class="about">
+            <h3>About this item</h3>
+            <p>
+                Powerful Samsung Galaxy S20 with compact design.<br>
+                Smooth performance with advanced processor.<br>
+                High-quality dual camera system.<br>
+                Durable design with water and dust resistance.<br>
+                Supports fast charging and wireless charging.
+            </p>
+        </div>
+
+        <!-- Product Information Table -->
+        <h3>Product Information</h3>
+        <table>
+            <tr>
+                <th>Brand</th>
+                <td>Galaxy S20</td>
+            </tr>
+            <tr>
+                <th>Operating System</th>
+                <td>Android</td>
+            </tr>
+            <tr>
+                <th>RAM</th>
+                <td>6.1 GB</td>
+            </tr>
+            <tr>
+                <th>CPU Model</th>
+                <td>Others</td>
+            </tr>
+                       <tr>
+                <th>Display</th>
+                <td>7.1-inch Super Retina XDR OLED</td>
+            </tr>
+            <tr>
+                <th>Processor</th>
+                <td>Samsung Galaxy S20 Processor</td>
+            </tr>
+                        <tr>
+                <th>Front Camera</th>
+                <td>12MP</td>
+            </tr>
+            <tr>
+                <th>Storage Options</th>
+                <td>128GB, 256GB, 632GB</td>
+            </tr>
+            <tr>
+                <th>Special Features</th>
+                <td>Fast Charging, Wireless Charging, Water-resistant, Durable Design</td>
+            </tr>
+            <tr>
+                <th>Product Dimensions</th>
+                <td>15 x 7 x 0.8 cm</td>
+            </tr>
+            <tr>
+                <th>Weight</th>
+                <td>203 g</td>
+            </tr>
+                              </table>
+
+        <div class="button-group">
+	<button class="cart-btn">$45,000</button><br><br>
+	<button class="buy-btn">Buy Now</button>
+	</div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

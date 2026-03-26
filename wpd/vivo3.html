@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vivo Y100 Shopping Page</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+.container {
+    width: 80%;
+    margin: 50px auto;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    gap: 40px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+/* Image section */
+.image-section img {
+    width: 300px;
+    height: auto;
+}
+
+/* Information section */
+.info-section {
+    flex: 1;
+}
+
+.info-section h1 {
+    color: #333;
+    margin-top: 0;
+}
+
+.about-section {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Buy Button */
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #0071e3;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #005bb5;
+}
+
+/* Vertical Table Style */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #f8f8f8;
+    width: 35%;
+    font-weight: bold;
+}
+
+tr:nth-child(even) td {
+    background-color: #f9f9f9;
+}
+
+tr:hover td {
+    background-color: #e6f2ff;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-section img {
+        width: 100%;
+    }
+}
+/* BUTTONS */
+.button-group{
+    margin-top:20px;
+}
+
+button{
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    font-size:15px;
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+.cart-btn{
+    background:#3399ff;
+    color:white;
+}
+
+.buy-btn{
+    background:#ffa41c;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Image Section -->
+    <div class="image-section">
+        <img src="https://fdn2.gsmarena.com/vv/pics/vivo/vivo-y100-1.jpg" alt="Vivo Y100">
+    </div>
+
+    <!-- Info Section -->
+    <div class="info-section">
+        <h1>Vivo Y100</h1>
+
+        <!-- Key Highlights -->
+        <ul>
+            <li>Brand: Vivo Y100</li>
+            <li>Operating System: Android</li>
+            <li>RAM: 6.1 GB</li>
+            <li>CPU: Others, 8.1 GHz</li>
+            <li>Display: 7.1-inch Super Retina XDR OLED</li>
+        </ul>
+
+        <!-- About this Item -->
+        <div class="about-section">
+            <h3>About this item</h3>
+            The Vivo Y100 features a stunning 7.1-inch Super Retina XDR OLED display for immersive visuals. 
+            It comes with dual 17MP rear cameras and a 12MP front camera, perfect for photography enthusiasts. 
+            Multiple storage options (128GB, 256GB, 632GB) make it ideal for all your apps and media. 
+            Powered by the Vivo Y100 Bionic processor, it ensures smooth performance for multitasking and gaming.
+        </div>
+
+        <!-- Technical Details Table -->
+        <table>
+            <tr>
+                <th>Specification</th>
+                <th>Details</th>
+            </tr>
+            <tr>
+                <td>Brand</td>
+                <td>Vivo Y100</td>
+            </tr>
+            <tr>
+                <td>Operating System</td>
+                <td>Android</td>
+            </tr>
+            <tr>
+                <td>RAM</td>
+                <td>6.1 GB</td>
+            </tr>
+            <tr>
+                <td>CPU Model</td>
+                <td>Others</td>
+            </tr>
+            <tr>
+                <td>CPU Speed</td>
+                <td>8.1 GHz</td>
+            </tr>
+            <tr>
+                <td>Display</td>
+                <td>7.1-inch Super Retina XDR OLED</td>
+            </tr>
+            <tr>
+                <td>Rear Camera</td>
+                <td>Dual 17MP</td>
+            </tr>
+            <tr>
+                <td>Front Camera</td>
+                <td>12MP</td>
+            </tr>
+            <tr>
+                <td>Storage Options</td>
+                <td>128GB, 256GB, 632GB</td>
+            </tr>
+            <tr>
+                <td>Processor</td>
+                <td>Vivo Y100 Bionic</td>
+            </tr>
+            <tr>
+                <td>Price</td>
+                <td>$75,900</td>
+            </tr>
+        </table>
+
+       <div class="button-group">
+<button class="cart-btn">$45,000</button><br><br>
+<button class="buy-btn">Buy Now</button>
+</div>
+
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone Mobiles Showcase</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #b3ffff;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            background-color: #000;
+            color: #fff;
+            padding: 30px 20px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+
+        header p {
+            font-size: 1.1em;
+        }
+
+        /* Container for mobiles */
+        .mobiles {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            padding: 30px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* Individual mobile card */
+        .mobile-card {
+            display: flex;
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .mobile-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+        }
+
+        .mobile-card img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .mobile-info {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .mobile-info h2 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .mobile-info p {
+            font-size: 1em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 22px;
+            background-color: #000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 0.95em;
+            transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+            align-self: flex-start;
+        }
+
+        .btn:hover {
+            background-color: #333;
+            transform: scale(1.05);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #000;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+               @media (max-width: 768px) {
+            .mobile-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .mobile-card img {
+                width: 100%;
+                height: auto;
+            }
+
+            .mobile-info {
+                padding: 15px;
+            }
+
+            .btn {
+                align-self: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>iPhone Mobiles</h1>
+    <p>Explore our top iPhone smartphones</p>
+</header>
+
+<main>
+    <section class="mobiles">
+
+        <!-- iPhone 14 -->
+        <div class="mobile-card">
+            <img src="iphone14.jpg" alt="iPhone 14">
+            <div class="mobile-info">
+                <h2>iPhone 14</h2>
+                <p>Flagship iPhone with advanced camera and A16 Bionic chip.
+
+        <ul>
+            <li><b>Brand:</b> Apple</li>
+            <li><b>Operating System:</b> iOS 16</li>
+            <li><b>Display:</b> 6.7-inch Super Retina XDR OLED</li>
+            <li><b>Processor:</b> Apple A17 Bionic</li>
+            <li><b>Camera:</b> Dual 12MP Rear + 12MP Front</li>
+            <li><b>Storage:</b> 128GB / 256GB / 512GB / 1TB</li>
+        </ul>
+
+</p>
+                <a href="iphone14.html" class="btn">View iPhone 14</a>
+            </div>
+        </div>
+
+        <!-- iPhone 17 -->
+        <div class="mobile-card">
+            <img src="iphone17.webp" alt="iPhone 17">
+            <div class="mobile-info">
+                <h2>iPhone 17</h2>
+                <p>Latest standard iPhone with excellent performance and camera.
+ <ul>
+            <li><b>Brand:</b> Apple</li>
+            <li><b>Operating System:</b> iOS 19</li>
+            <li><b>Display:</b> 7.1-inch Super Retina XDR OLED</li>
+            <li><b>Processor:</b> Apple A17 Bionic</li>
+            <li><b>Camera:</b> 48MP Triple Rear + 12MP Front</li>
+            <li><b>Storage:</b> 128GB / 256GB / 512GB / 1TB</li>
+        </ul>
+
+</p>
+                <a href="iphone17.html" class="btn">View iPhone 17</a>
+            </div>
+        </div>
+
+        <!-- iPhone 13 -->
+        <div class="mobile-card">
+            <img src="iphone13.jpg" alt="iPhone 13">
+            <div class="mobile-info">
+                <h2>iPhone 13</h2>
+                <p>Compact and powerful phone with strong battery life.
+<ul>
+                <li><b>Brand</b> = Apple</li>
+                <li><b>Operating System</b> = iOS</li>
+                <li><b>RAM Memory Installed Size</b> = 6 GB</li>
+                <li><b>CPU Model</b> = A15 Bionic</li>
+                <li><b>CPU Speed </b>= 3.22 GHz</li>
+            </ul>
+
+</p>
+                <a href="iphone13.html" class="btn">View iPhone 13</a>
+            </div>
+        </div>
+
+        <!-- iPhone SE -->
+        <div class="mobile-card">
+            <img src="iphoneSE.jpg" alt="iPhone SE">
+            <div class="mobile-info">
+                <h2>iPhone SE</h2>
+                <p>Classic design with strong performance at a lower price.
+<ul>
+            <li><b>Brand:</b> Apple</li>
+            <li><b>Operating System:</b> iOS</li>
+            <li><b>RAM:</b> 7.1 GB</li>
+            <li><b>CPU Model:</b> Others</li>
+            <li><b>CPU Speed:</b> 6.1 GHz</li>
+        </ul>
+</p>
+                <a href="iphoneSE.html" class="btn">View iPhone SE</a>
+            </div>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 iPhone Mobile Showcase</p>
+</footer>
+
+</body>
+</html>

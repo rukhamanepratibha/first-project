@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivo Mobiles Showcase</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ccccb3;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 30px 20px;
+}
+
+/* CONTAINER */
+.mobiles {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CARD */
+.mobile-card {
+    display: flex;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.mobile-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+.mobile-card img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* INFO */
+.mobile-info {
+    padding: 20px;
+}
+
+.mobile-info h2 {
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.mobile-info p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* LIST */
+.mobile-info ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #000000;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3949ab;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .mobile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mobile-card img {
+        width: 100%;
+        height: auto;
+    }
+}
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Vivo Mobiles</h1>
+<p>Explore Our Top Vivo Smartphones</p>
+</header>
+
+<section class="mobiles">
+
+<!-- Vivo X90 Pro -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/vivo/vivo-x90-pro-1.jpg">
+<div class="mobile-info">
+<h2>Vivo X90 Pro 5G</h2>
+<p>Flagship smartphone with ZEISS camera system and powerful performance.</p>
+
+<ul>
+<li><b>Processor:</b> Dimensity 9200</li>
+<li><b>Camera:</b> 50MP ZEISS</li>
+<li><b>Display:</b> AMOLED 6.78"</li>
+<li><b>Battery:</b> 4870mAh</li>
+<li><b>Storage:</b> 256GB / 512GB</li>
+</ul>
+
+<a href="vivo1.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- Vivo V27 Pro -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/vivo/vivo-v27-pro-1.jpg">
+<div class="mobile-info">
+<h2>Vivo V27 Pro 5G</h2>
+<p>Slim design with AMOLED display and excellent selfie camera.</p>
+
+<ul>
+<li><b>Processor:</b> Dimensity 8200</li>
+<li><b>Camera:</b> 50MP Sony IMX766</li>
+<li><b>Display:</b> AMOLED 6.78"</li>
+<li><b>Battery:</b> 4600mAh</li>
+<li><b>Charging:</b> 66W Fast Charge</li>
+</ul>
+
+<a href="vivo2.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- Vivo Y100 -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/vivo/vivo-y100-1.jpg">
+<div class="mobile-info">
+<h2>Vivo Y100 5G</h2>
+<p>Mid-range phone with smooth performance and stylish design.</p>
+
+<ul>
+<li><b>Processor:</b> Dimensity 900</li>
+<li><b>Camera:</b> 64MP OIS</li>
+<li><b>Display:</b> AMOLED 6.38"</li>
+<li><b>Battery:</b> 4500mAh</li>
+<li><b>Special:</b> Color-changing back</li>
+</ul>
+
+<a href="vivo3.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- Vivo V25 -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/vivo/vivo-v25-1.jpg">
+<div class="mobile-info">
+<h2>Vivo V25 5G</h2>
+<p>Stylish smartphone with elegant design and good camera.</p>
+
+<ul>
+<li><b>Processor:</b> Dimensity 900</li>
+<li><b>Camera:</b> 64MP OIS</li>
+<li><b>Display:</b> AMOLED 6.44"</li>
+<li><b>Battery:</b> 4500mAh</li>
+<li><b>Charging:</b> 44W</li>
+</ul>
+
+<a href="vivo4.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- Vivo Y35 -->
+<div class="mobile-card">
+<img src="https://fdn2.gsmarena.com/vv/pics/vivo/vivo-y35-1.jpg">
+<div class="mobile-info">
+<h2>Vivo Y35</h2>
+<p>Budget-friendly device with reliable performance.</p>
+
+<ul>
+<li><b>Processor:</b> Snapdragon 680</li>
+<li><b>Camera:</b> 50MP</li>
+<li><b>Display:</b> 6.58" LCD</li>
+<li><b>Battery:</b> 5000mAh</li>
+<li><b>Charging:</b> 44W</li>
+</ul>
+
+<a href="vivo5.html" class="btn">View Details</a>
+</div>
+</div>
+
+</section>
+<footer>
+<p>&copy; 2026 Samsung Mobile Showcase</p>
+</footer>
+</body>
+</html>

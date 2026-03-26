@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iPhone 14 Pro</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    gap: 40px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.image-section img {
+    width: 500px;
+    height: 600px;
+}
+
+.info-section {
+    flex: 1;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+ul {
+    margin-top: 10px;
+}
+
+.about {
+    margin-top: 15px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #0071e3;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005bb5;
+}
+
+/* Vertical Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #f2f2f2;
+    width: 35%;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-section img {
+        width: 100%;
+    }
+}
+/* BUTTONS */
+.button-group{
+    margin-top:20px;
+}
+
+button{
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    font-size:15px;
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+.cart-btn{
+    background:#3399ff;
+}
+
+.buy-btn{
+    background:#ffa41c;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Image -->
+    <div class="image-section">
+        <img src="iphone14.jpg" alt="iPhone 14" width="1000" height="1000">    </div>
+
+    <!-- Right Info Section -->
+    <div class="info-section">
+        <h1>iPhone 14 Pro</h1>
+
+        <ul>
+            <li><b>Brand:</b> Apple</li>
+            <li><b>Operating System:</b> iOS 16</li>
+            <li><b>Display:</b> 6.7-inch Super Retina XDR OLED</li>
+            <li><b>Processor:</b> Apple A17 Bionic</li>
+            <li><b>Camera:</b> Dual 12MP Rear + 12MP Front</li>
+            <li><b>Storage:</b> 128GB / 256GB / 512GB / 1TB</li>
+        </ul>
+
+        <!-- About Section -->
+        <div class="about">
+            <h3>About this item</h3>
+            <p>
+                Premium aluminium unibody design.<br>
+                Advanced Ceramic Shield protection.<br>
+                8x optical zoom pro camera system.<br>
+                Built-in Apple Intelligence features.<br>
+                Wi-Fi 7, 5G and Bluetooth 6 support.<br>
+                Emergency Crash Detection technology.
+            </p>
+        </div>
+
+        <!-- Vertical Table -->
+        <h3>Technical Specifications</h3>
+        <table>
+            <tr>
+                <th>Display</th>
+                <td>6.7-inch Super Retina XDR display</td>
+            </tr>
+            <tr>
+                <th>Capacity</th>
+                <td>128GB, 256GB, 512GB, 1TB</td>
+            </tr>
+            <tr>
+                <th>Splash, Water, and Dust Resistant</th>
+                <td>Ceramic Shield front, glass back and aluminum design, water and dust resistant (IP68 - max depth 6 meters up to 30 minutes)</td>
+            </tr>
+            <tr>
+                <th>Camera and Video</th>
+                <td>Dual-camera system: 12MP Main, 12MP Ultrawide with Portrait mode, Depth Control, Portrait Lighting, Smart HDR 4, and 4K Dolby Vision HDR video up to 60 fps</td>
+            </tr>
+            <tr>
+                <th>Front Camera</th>
+                <td>12MP TrueDepth front camera with Portrait mode, Depth Control, Portrait Lighting, and Smart HDR 4</td>
+            </tr>
+            <tr>
+                <th>Power and Battery</th>
+                <td>
+                    Video playback: Up to 26 hours<br>
+                    Video playback (streamed): Up to 20 hours<br>
+                    Audio playback: Up to 100 hours<br>
+                    20W adapter or higher (sold separately)<br>
+                    Fast-charge capable: Up to 50% charge in ~30 minutes with 20W adapter or higher
+                </td>
+            </tr>
+            <tr>
+                <th>In the Box</th>
+                <td>iPhone with iOS 16, USB-C to Lightning Cable, Documentation</td>
+            </tr>
+            <tr>
+                <th>Warranty</th>
+                <td>Apple-branded hardware product and accessories contained in the original packaging (“Apple Product”) come with a One-Year Limited Warranty. See apple.com/in/legal/warranty for details</td>
+            </tr>
+            <tr>
+                <th>Height</th>
+                <td>6.33 inches (160.8 mm)</td>
+            </tr>
+            <tr>
+                <th>Width</th>
+                <td>3.07 inches (78.1 mm)</td>
+            </tr>
+            <tr>
+                <th>Depth</th>
+                <td>0.31 inch (7.80 mm)</td>
+            </tr>
+            <tr>
+                <th>Weight</th>
+                <td>7.16 ounces (203 grams)</td>
+            </tr>
+        </table>
+
+         <div class="button-group">
+<button class="cart-btn">$45,000</button>
+<button class="buy-btn">Buy Now</button>
+</div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

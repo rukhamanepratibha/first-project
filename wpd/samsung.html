@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samsung Mobiles Showcase</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ccffcc;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    background-color:#000000;
+    color: white;
+    padding: 30px 20px;
+}
+
+/* CONTAINER */
+.mobiles {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CARD */
+.mobile-card {
+    display: flex;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.mobile-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+.mobile-card img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* INFO */
+.mobile-info {
+    padding: 20px;
+}
+
+.mobile-info h2 {
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.mobile-info p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* PLACE STYLE */
+.place {
+    margin-bottom: 10px;
+    color: #222;
+    font-weight: bold;
+}
+
+/* LIST */
+.mobile-info ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #000000;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3949ab;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .mobile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mobile-card img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Samsung Mobiles</h1>
+<p>Explore Our Top Samsung Smartphones</p>
+</header>
+
+<section class="mobiles">
+
+<!-- Galaxy S23 -->
+<div class="mobile-card">
+<img src="samsung1.jpg" alt="Samsung Galaxy S23">
+<div class="mobile-info">
+<h2>Samsung Galaxy S23</h2>
+<p>Flagship phone with powerful performance and premium camera.</p>
+
+<p class="place">📍 Available in: Pune, Mumbai, Delhi</p>
+
+<ul>
+<li><b>Processor:</b> Snapdragon 8 Gen 2</li>
+<li><b>Display:</b> 6.1" AMOLED</li>
+<li><b>Camera:</b> 50MP Triple Camera</li>
+<li><b>Battery:</b> 3900mAh</li>
+<li><b>Storage:</b> 128GB / 256GB</li>
+</ul>
+
+<a href="samsung1.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- Galaxy S22 -->
+<div class="mobile-card">
+<img src="samsung2.jpg" alt="Samsung Galaxy S22">
+<div class="mobile-info">
+<h2>Samsung Galaxy S22</h2>
+<p>Stylish design with top-notch display and flagship features.</p>
+
+<p class="place">📍 Available in: Pune, Mumbai, Delhi</p>
+
+<ul>
+<li><b>Processor:</b> Snapdragon 8 Gen 1</li>
+<li><b>Display:</b> 6.1" AMOLED</li>
+<li><b>Camera:</b> 50MP Triple Camera</li>
+<li><b>Battery:</b> 3700mAh</li>
+<li><b>Storage:</b> 128GB / 256GB</li>
+</ul>
+
+<a href="samsung2.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- Galaxy Note 20 -->
+<div class="mobile-card">
+<img src="samsung3.jpg" alt="Samsung Galaxy Note 20">
+<div class="mobile-info">
+<h2>Samsung Galaxy Note 20</h2>
+<p>Large display with S-Pen support for productivity.</p>
+
+<p class="place">📍 Available in: Pune, Mumbai, Delhi</p>
+
+<ul>
+<li><b>Processor:</b> Exynos 990 / Snapdragon 865+</li>
+<li><b>Display:</b> 6.7" AMOLED</li>
+<li><b>Camera:</b> 64MP Triple Camera</li>
+<li><b>Battery:</b> 4300mAh</li>
+<li><b>Special:</b> S-Pen Support</li>
+</ul>
+
+<a href="samsung3.html" class="btn">View Details</a>
+</div>
+</div>
+
+<!-- Galaxy A53 -->
+<div class="mobile-card">
+<img src="samsung4.jpg" alt="Samsung Galaxy A53">
+<div class="mobile-info">
+<h2>Samsung Galaxy A53</h2>
+<p>Mid-range smartphone with strong battery and good camera.</p>
+
+<p class="place">📍 Available in: Pune, Mumbai, Delhi</p>
+
+<ul>
+<li><b>Processor:</b> Exynos 1280</li>
+<li><b>Display:</b> 6.5" AMOLED</li>
+<li><b>Camera:</b> 64MP Quad Camera</li>
+<li><b>Battery:</b> 5000mAh</li>
+<li><b>Storage:</b> 128GB / 256GB</li>
+</ul>
+
+<a href="samsung4.html" class="btn">View Details</a>
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>&copy; 2026 Samsung Mobile Showcase</p>
+</footer>
+
+</body>
+</html>

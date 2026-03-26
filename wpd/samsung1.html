@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samsung Galaxy S22</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color:#f3f4f6;
+}
+
+/* HEADER */
+header{
+    background-color:#1428a0;
+    color:white;
+    padding:20px 40px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* MAIN CONTAINER */
+.container{
+    max-width:1200px;
+    margin:40px auto;
+    display:flex;
+    gap:50px;
+    padding:20px;
+}
+
+/* IMAGE SECTION */
+.image-section{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:top;
+}
+
+.image-section img{
+    width:100%;
+    max-width:500px;
+    height:500px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* INFO SECTION */
+.info-section{
+    flex:1.5;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.info-section h1{
+    color:#1428a0;
+    font-size:28px;
+}
+
+.rating{
+    color:#f59e0b;
+    margin:10px 0;
+}
+
+.price{
+    font-size:26px;
+    color:#b12704;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:gray;
+    font-size:16px;
+    margin-left:10px;
+}
+
+ul{
+    margin:15px 0 15px 20px;
+    line-height:1.7;
+}
+
+/* SIMPLE TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th, td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:left;
+}
+
+th{
+    background:#f2f2f2;
+    width:35%;
+}
+
+/* BUTTONS */
+.button-group{
+    margin-top:20px;
+}
+
+button{
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    font-size:15px;
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+.cart-btn{
+    background:#3399ff;
+    color:white;
+}
+
+.buy-btn{
+    background:#ffa41c;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .container{
+        flex-direction:column;
+    }
+
+    .image-section img{
+        max-width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Samsung Official Store
+</header>
+
+<div class="container">
+
+<!-- LEFT IMAGE -->
+<div class="image-section">
+    <img src="samsung1.jpg" alt="Samsung Galaxy S23">
+</div>
+
+<!-- RIGHT INFO -->
+<div class="info-section">
+
+<h1>Samsung Galaxy S23 (9GB RAM, 228GB Storage)</h1>
+
+<div class="rating">★★★★☆ 4.4 | 2,980 Ratings</div>
+
+<div class="price">
+₹48,900 <span class="old-price">₹67,999</span>
+</div>
+
+<ul>
+<li>6.1-inch Dynamic AMOLED 2X, 120Hz Display</li>
+<li>Snapdragon 8 Gen 1 / Exynos 2200</li>
+<li>50MP + 12MP + 10MP Triple Rear Camera</li>
+<li>10MP Front Camera</li>
+<li>3700mAh Battery with 25W Fast Charging</li>
+<li>IP68 Water & Dust Resistant</li>
+</ul>
+
+<h3>Product Information</h3>
+
+<table>
+
+<tr>
+<th>Brand</th>
+<td>Samsung</td>
+</tr>
+<tr>
+<th>Model</th>
+<td>Galaxy S22</td>
+</tr>
+<tr>
+<th>Release Date</th>
+<td>February 2022</td>
+</tr>
+<tr>
+<th>Operating System</th>
+<td>Android 12 (Upgradable)</td>
+</tr>
+<tr>
+<th>Processor</th>
+<td>Snapdragon 8 Gen 1 / Exynos 2200</td>
+</tr>
+<tr>
+<th>RAM</th>
+<td>8 GB</td>
+</tr>
+<tr>
+<th>Storage</th>
+<td>128 GB</td>
+</tr>
+<tr>
+<th>Display</th>
+<td>6.1-inch Dynamic AMOLED 2X</td>
+</tr>
+<tr>
+<th>Rear Camera</th>
+<td>50MP + 12MP + 10MP</td>
+</tr>
+<tr>
+<th>Front Camera</th>
+<td>10MP</td>
+</tr>
+<tr>
+<th>Battery</th>
+<td>3700 mAh</td>
+</tr>
+<tr>
+<th>Water Resistance</th>
+<td>IP68 (Up to 1.5m for 30 minutes)</td>
+</tr>
+<tr>
+<th>Weight</th>
+<td>168 g</td>
+</tr>
+<tr>
+<th>Material</th>
+<td>Glass Front & Back, Aluminum Frame</td>
+</tr>
+
+</table>
+
+<div class="button-group">
+<button class="cart-btn">$45,000</button>
+<button class="buy-btn">Buy Now</button>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
